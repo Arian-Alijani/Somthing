@@ -1,1 +1,2 @@
-vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@cdn3-87.vk-cdnvideo.com:8443?encryption=none&type=tcp&security=tls&headerType=none&insecure=1&allowInsecure=1#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20%40v2rayTG%20%7C%2041
+vless://76c75192-37fb-408d-94e9-3e4b570fdb36@194.87.242.23:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=stream.selectus.ru&fp=firefox&pbk=ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU&sid=b0f839d2a5c7e146#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20%40SOSkeyNET%20%7C%2027
+vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@cdn3-87.vk-cdnvideo.com:8443?encryption=none&type=tcp&security=tls&headerType=none&insecure=1&allowInsecure=1#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20%40v2rayTG%20%7C%2040
