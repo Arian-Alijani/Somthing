@@ -1,4 +1,2 @@
-vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@tr1-bp4.wcloud.su:3388?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=tr1-bp4.wcloud.su#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40V2All%20%7C%2032
-vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@tr1-bp4.wcloud.su:3388?security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=tr1-bp4.wcloud.su#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40V2All%20%7C%2040
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%205
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%2014
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VTNwc1Iwc1F1UXhXWG9CSEI0S1REM1lhY3dRd1MyMVh2U0V5OQ@45.129.96.62:41348#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40v2rayTG%20%7C%209
