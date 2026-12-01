@@ -1,5 +1,5 @@
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%2021
-http://185.215.132.18:19999/#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%40bored_vpn%20%7C%2041
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%2033
+http://185.215.132.18:19999/#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%40bored_vpn%20%7C%2042
 http://8.8.8.8:53/#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%40UnlimitedDev%20%7C%2026
 http://netlify.parsashonam.sbs:444#%40Parsashonam%20%7C%2042
 http://vercel.parsashonam.sbs:2096#%40Parsashonam%20%7C%2046
