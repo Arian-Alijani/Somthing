@@ -1,3 +1,4 @@
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=30b206c7.ferrin.uk&type=xhttp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40V2All%20%7C%2011
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%2045
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.h1clayd.click:443?encryption=none&fp=&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&security=reality&sid=d27691e9594ce748&sni=b555a3t.de17.h1clayd.click&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40SOSkeyNET%20%7C%2020
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40FreakConfig%20%7C%2049
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VTNwc1Iwc1F1UXhXWG9CSEI0S1REM1lhY3dRd1MyMVh2U0V5OQ@45.129.96.62:41348#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40v2rayTG%20%7C%209
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=frames.larchstatic.com&fp=chrome&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40Farah_VPN%20%7C%2015
