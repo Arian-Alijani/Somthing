@@ -1,2 +1,0 @@
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?path=%2Fc54a815e676d9acc&security=tls&encryption=none&insecure=0&host=xray-ikmqcro3-rapid-river-6.cloady.io&fp=firefox&type=ws&allowInsecure=0&sni=xray-ikmqcro3-rapid-river-6.cloady.io#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40daily_configs%20%7C%2039
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40daily_configs%20%7C%2040

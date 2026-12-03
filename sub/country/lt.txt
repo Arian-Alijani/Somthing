@@ -1,0 +1,1 @@
+vless://1472de90-39c6-44d8-8e40-eb770b2157ff@93.115.24.179:8443?mode=auto&path=%2Fastral-edge-h1&security=reality&encryption=none&pbk=OlPWlKmD5GYqS1ZlHYAxvJrNUwMdkkjiVDKYy7fWiTk&host=www.apple.com&fp=firefox&type=xhttp&sni=www.apple.com&sid=a321feb4cb08b202#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%7C%20%40SOSkeyNET%20%7C%203
