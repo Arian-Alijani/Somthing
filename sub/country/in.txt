@@ -1,2 +1,0 @@
-vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40SOSkeyNET%20%7C%206
-vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?&security=tls&fp=chrome&sni=wallweb1.shipzo.tech&type=ws&headerType=none&host=wallweb1.shipzo.tech&path=%2Fvless#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40Farah_VPN%20%7C%205
