@@ -1,1 +1,0 @@
-vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=dkfsoyk9ju2as.cloudfront.net&type=ws&headerType=none&host=dkfsoyk9ju2as.cloudfront.net&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20%40Farah_VPN%20%7C%2013
