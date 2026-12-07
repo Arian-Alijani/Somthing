@@ -1,3 +1,4 @@
+vless://28148d85-ca5a-4068-b3f4-25300ef37f7a@zibanabz.jonsonvip.ir:3939?flow=xtls-rprx-vision&security=reality&sni=ai.android&fp=firefox&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=%2F16504cba99195d6&path=%2F%40zibanabz#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40SOSkeyNET%20%7C%202
 vless://28148d85-ca5a-4068-b3f4-25300ef37f7a@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40ZibaNabz%20%7C%201
 vless://28148d85-ca5a-4068-b3f4-25300ef37f7a@zibanabz.jonsonvip.ir:8080?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ssh.webdade.com&fp=firefox&pbk=aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY&sid=ed516450fce897dd&type=tcp&headerType=none&path=%2F%40zibanabz%40zibanabz%40zibanabz#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40ZibaNabz%20%7C%202
 vless://28148d85-ca5a-4068-b3f4-25300ef37f7a@zibanabz.jonsonvip.ir:3939?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ai.android&fp=firefox&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=%2F16504cba99195d6&type=tcp&headerType=none&path=%2F%40zibanabz#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40ZibaNabz%20%7C%203
@@ -50,7 +51,7 @@ vless://14f70782-0588-4837-b5ff-e8bfb253aec2@zibanabz.jonsonvip.ir:3939?encrypti
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSb0FSSkxUbE1KT0ZWSXVR@20.166.121.63:443#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40bored_vpn%20%7C%2042
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTdUtQMGtSR0M1MXBUNzNK@20.123.9.179:443?#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40one_shop_official%20%7C%2023
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ek42V0R3NVdiYWQ3WlZi@20.223.152.73:443#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40v2rayTG%20%7C%203
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZmdFR3E1YTN0SmlMcFVx@20.234.98.208:443?#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40fast78_channel%20%7C%2016
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZmdFR3E1YTN0SmlMcFVx@20.234.98.208:443?#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40fast78_channel%20%7C%2017
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpLdTdmRnhTZ3VDZkNGT2hZ@20.166.51.228:443#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40JKVPN%20%7C%204
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZkxya3VBUElSalFvb2Uw@4.231.217.136:443#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40JKVPN%20%7C%2027
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2S3pObVFKblAwN1lzN0Zw@4.231.217.136:443#%F0%9F%87%AE%F0%9F%87%AA%20IE%20%7C%20%40JKVPN%20%7C%2028
