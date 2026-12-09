@@ -1,0 +1,2 @@
+vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&fp=firefox&type=grpc&serviceName=UserService&sni=ufw.org&sid=595704f74eb6#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%7C%20%40v2ray_dalghak%20%7C%2021
+vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?mode=gun&security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&fp=chrome&type=grpc&serviceName=UserService&sni=ufw.org&sid=595704f74eb6#%F0%9F%87%B1%F0%9F%87%B9%20LT%20%7C%20%40bored_vpn%20%7C%203
