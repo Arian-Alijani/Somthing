@@ -1,2 +1,1 @@
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?sni=44-ml-2.ccc4vortex.top&type=ws&allowInsecure=1&path=/images&host=44-ml-2.ccc4vortex.top#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20%40v2ray_dalghak%20%7C%2013
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.169.242:50099#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20%40v2rayTG%20%7C%2010
