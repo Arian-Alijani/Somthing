@@ -1,0 +1,1 @@
+vless://f30b0636-e83b-490a-a8cb-00dd40e96395@193.56.135.132:443?security=reality&encryption=none&pbk=w1mmQKbOEwNNrUA4kNQz3HuHmM_7i_E2viiqPg-Plho&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tn.orbivault.ru&sid=19fca52f#%F0%9F%87%AE%F0%9F%87%B6%20IQ%20%7C%20%40planB_net%20%7C%205
