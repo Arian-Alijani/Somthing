@@ -1,0 +1,2 @@
+vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@at-108-nsl7.new-wave-split.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=fVa30KkL-Q-B7C0WHvGh30NTLaUCUM_0a2QOd9p6BHo&security=reality&sid=4cffb186a2c09392&sni=at-108-nsl7.new-wave-split.site&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40v2ray_dalghak%20%7C%2022
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#%F0%9F%87%AE%F0%9F%87%B3%20IN%20%7C%20%40Farah_VPN%20%7C%2015
