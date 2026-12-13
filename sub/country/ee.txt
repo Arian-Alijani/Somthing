@@ -1,3 +1,2 @@
-vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40v2ray_dalghak%20%7C%2031
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VTNwc1Iwc1F1UXhXWG9CSEI0S1REM1lhY3dRd1MyMVh2U0V5OQ@45.129.96.62:41348#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40v2rayTG%20%7C%208
-vless://4b5006f0-824e-4b15-bb2f-348aeeb7a251@141.98.165.146:443?mode=gun&security=reality&encryption=none&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&type=grpc&serviceName=grpc&sni=dl.google.com#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40V2RAYROZ%20%7C%2028
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VTNwc1Iwc1F1UXhXWG9CSEI0S1REM1lhY3dRd1MyMVh2U0V5OQ@45.129.96.62:41348#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40v2rayTG%20%7C%209
+vless://4b5006f0-824e-4b15-bb2f-348aeeb7a251@141.98.165.146:443?mode=gun&security=reality&encryption=none&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&type=grpc&serviceName=grpc&sni=dl.google.com#%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20%40V2RAYROZ%20%7C%2026
