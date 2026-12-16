@@ -1,0 +1,1 @@
+wireguard://2CNFFq%2FHGokC4IbhuNyFaeCFBZIgQoVpe2u8JiBnplE%3D@wr1turk.almaturbo.xyz:51820?address=10.66.66.130%2F32&presharedkey=&reserved=0%2C0%2C0&publickey=ed9t%2F6e%2FpQAN70ABlVKWLfYl3Gqw5WYVuAHo27MwbEw%3D&mtu=1280#%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20%40SOSkeyNET%20%7C%208
