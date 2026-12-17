@@ -1,1 +1,2 @@
+vless://889d642e-5d0f-44e6-956a-fee3ae5d671c@tun-4.katooniha.my.id:3300?security=reality&encryption=none&pbk=tfO2La00NpMOsJRHaEBnsK14n1q-b3IntO0PDr34B2A&headerType=&fp=chrome&type=tcp&sni=lamssettings-pa.googleapis.com&sid=b3af270d10262f3e#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%7C%20%40SOSkeyNET%20%7C%2020
 vless://4a1b6409-c3a5-496d-86ec-d4060c31dfca@95.182.99.249:55237?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%7C%20%40configV2rayForFree%20%7C%2039
