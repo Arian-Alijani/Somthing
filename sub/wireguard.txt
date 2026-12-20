@@ -1,0 +1,1 @@
+wireguard://oEQwVCMcToWW%2BbP0CNd8Rb9YrwVllQm0BEQvOQrW4mI%3D@tunel-lxxn.povrak.ir:1010?address=10.0.2.32%2F32&presharedkey=JRGcZWraXhf43khzojO8LlzBRbRd1iJ6o34VIAVCIvw%3D&reserved=0%2C0%2C0&publickey=g3cu7WOUitAoA8UwxMAfw3V7%2FbPUOSgzRHcC2IkvP1s%3D&dns=&mtu=1420#%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20%40SOSkeyNET%20%7C%2021
