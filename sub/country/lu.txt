@@ -1,4 +1,4 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-lu9294.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20%40v2ray_dalghak%20%7C%2028
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.198.9:19999#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20%40bored_vpn%20%7C%203
+vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=9c40e4c22cf4aa471162fdc88316d7b7714a371cebfcbb078b219a1bdfb94eb8&path=%2F&security=tls&encryption=none&insecure=0&host=force2-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force2-xn.xelfona.ir#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20%40one_shop_official%20%7C%2018
 http://stun.voipgate.com:3478/#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20%40Ln2Ray%20%7C%207
 http://stun.mixvoip.com:3478/#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20%40Ln2Ray%20%7C%208
