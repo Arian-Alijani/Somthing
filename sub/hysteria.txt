@@ -1,3 +1,5 @@
+hysteria2://Vpndanger%3A23b850500c194c26209ceaf45b697527@45.38.19.76:443?security=tls&obfs=salamander&obfs-password=4c4140ccb4e89dafc64f531869838f1c&insecure=1&pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&sni=dl.google.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%40SOSkeyNET%20%7C%2026
+hysteria2://vpndanger%3A59ee6ab760279ff438cfd8b97a18b31a@45.38.19.76:8443?security=tls&obfs=salamander&obfs-password=4c4140ccb4e89dafc64f531869838f1c&insecure=1&pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&sni=dl.google.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20%40v2ray_dalghak%20%7C%204
 hysteria2://28c05d48e2f470d07a4c392c9bd43849@quran.mci.ai:443?security=tls&insecure=0#%40NTGreenplus%20%7C%2013
 hysteria2://782efefcaac2a7f26e2be42f7bc5d75a@quran.mci.ai:443?security=tls&insecure=1&sni=quran.mci.ai#%40NTGreenplus%20%7C%2014
 hysteria2://1af84dc4749dbc10031389e03a96ba96@quran.mci.ai:443?security=tls&insecure=0#%40NTGreenplus%20%7C%2018
