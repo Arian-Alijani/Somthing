@@ -1,3 +1,6 @@
+trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2All%20%7C%208
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2All%20%7C%2023
+trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2All%20%7C%2024
 vless://3ae00194-1bc0-0bf4-9564-3c55b1c6d485@122.8.45.3:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=D2SXHZRRYM0WcFChGWd57XB-U73aIsGfMpe2-Gq5XSs&fp=chrome&type=xhttp&sni=download.nvidia.com#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2RAY_VMESS_free%20%7C%201
 vless://3ae00194-1bc0-0bf4-9564-3c55b1c6d485@122.8.45.3:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo&fp=chrome&type=xhttp&sni=www.hp.com#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2RAY_VMESS_free%20%7C%202
 vless://3ae00194-1bc0-0bf4-9564-3c55b1c6d485@122.8.45.3:8443?mode=gun&security=reality&encryption=none&pbk=QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo&fp=chrome&type=grpc&serviceName=TunService&sni=www.hp.com#%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20%40V2RAY_VMESS_free%20%7C%203
