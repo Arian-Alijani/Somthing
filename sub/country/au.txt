@@ -1,3 +1,0 @@
-trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&headerType=none&sni=glad-mallard.otter826.click&insecure=1&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20%40v2ray_dalghak%20%7C%2028
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20%40Farah_VPN%20%7C%208
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20%40Farah_VPN%20%7C%2010
