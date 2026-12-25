@@ -1,0 +1,2 @@
+vless://%40narcod_ping@85.133.228.198:41546?type=tcp&path=%2F&host=varzesh3.com&headerType=http&security=none#%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20%40narcod_ping%20%7C%201
+vless://narcod_ping@85.133.228.198:41546?type=tcp&path=%2F&host=varzesh3.com&headerType=http&security=none#%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20%40narcod_ping%20%7C%202
