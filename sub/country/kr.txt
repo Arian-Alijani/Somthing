@@ -1,4 +1,4 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM@13.125.176.174:8443?#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40one_shop_official%20%7C%2049
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.176.226.66:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40SimChin_ir%20%7C%208
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=off&path=%2f&allow_insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40payam_nsi%20%7C%2028
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?sni=www.bing.com%2ckr&path=%2f&allow_insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40payam_nsi%20%7C%2029
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=off&path=%2f&allow_insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40payam_nsi%20%7C%2027
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?sni=www.bing.com%2ckr&path=%2f&allow_insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20%40payam_nsi%20%7C%2028
