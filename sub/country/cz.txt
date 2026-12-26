@@ -1,1 +1,0 @@
-vless://34840579-7feb-4b0d-ba02-70e5aee611e1@153.76.190.228:11443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=153.76.190.38&fp=firefox&pbk=iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY&sid=2469c9b9343568c6&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20%40v2ray_dalghak%20%7C%201

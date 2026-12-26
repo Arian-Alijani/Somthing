@@ -1,4 +1,0 @@
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40V2All%20%7C%2035
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40V2All%20%7C%2036
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpma1h0dkNFUTFaVTFyekYzZklLMGZ3PT0@77.240.38.27:8443#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40configV2rayForFree%20%7C%2015
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40fast78_channel%20%7C%208
