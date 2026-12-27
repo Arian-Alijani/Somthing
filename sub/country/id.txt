@@ -1,1 +1,2 @@
 vless://aaaaaaa1-bbbb-4ccc-accc-eeeeeeeeeee1@web.xhamster.biz.id:443?encryption=none&security=tls&sni=web.xhamster.biz.id&type=ws&host=web.xhamster.biz.id&path=%2FFree-CF-Proxy-AT4#%F0%9F%87%AE%F0%9F%87%A9%20ID%20%7C%20%40prroxyng%20%7C%2028
+vless://00f9eb23-97a7-45c2-84f5-2e977eb61a51@168.110.215.172:8443?&type=ws&headerType=none&host=168.110.215.172&path=%2F#%F0%9F%87%AE%F0%9F%87%A9%20ID%20%7C%20%40Farah_VPN%20%7C%2024
