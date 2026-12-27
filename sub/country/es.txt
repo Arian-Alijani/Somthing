@@ -1,6 +1,3 @@
-vless://f357b6d2-3b94-4f7e-9427-e17738544c7c@154.62.226.179:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SXEvAlWSpx8VROCOaaExX_U8UIvs7yzGVgJ1yssN9lA&security=reality&sid=e2632df1b15fa649&sni=www.ubuntu.com&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40SOSkeyNET%20%7C%2011
 trojan://74480619-b6a8-4ab8-94e1-1132fc18b2fa@185.18.250.252:443?path=%2Fau-mt&security=tls&insecure=0&host=unnes.ac.id.r3xxe.eu.cc&type=ws&allowInsecure=0&sni=unnes.ac.id.r3xxe.eu.cc#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40configV2rayForFree%20%7C%2047
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.81:19999#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40Farah_VPN%20%7C%208
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40Farah_VPN%20%7C%2021
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&security=tls&sni=es1.efv.me&fp=chrome&insecure=0&allowInsecure=0&type=xhttp&host=es1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&mode=stream-one#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40Farah_VPN%20%7C%2038
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HqvCfh7ggRVMgfCBARmFyYWhfVlBOIHwgNDUiLCJhZGQiOiIxNTEuMjQ3Ljc4LjcxIiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.45:19999#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40Farah_VPN%20%7C%205
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.18:19999#%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20%40Farah_VPN%20%7C%209
