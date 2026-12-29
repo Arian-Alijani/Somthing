@@ -1,4 +1,2 @@
 vless://2b0e5676-fb62-4bf0-9607-6e7818421e8e@62.83.41.69:8443?path=%2FAU6W&security=tls&encryption=none&insecure=0&host=au6.pad-sservice.lat&fp=firefox&type=ws&allowInsecure=0&sni=au6.pad-sservice.lat#%F0%9F%87%A6%F0%9F%87%B9%20AT%20%7C%20%40FreeConfigForYou%20%7C%2017
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA%3D%3D@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9%20AT%20%7C%20%40V2rayng_Fast%20%7C%2040
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.44:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20%7C%20%40V2All%20%7C%2041
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9%20AT%20%7C%20%40Farah_VPN%20%7C%2012
