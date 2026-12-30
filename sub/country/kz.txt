@@ -1,3 +1,2 @@
-vless://5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d@31.43.179.0:443?path=%2F6q9UJmS2CckAEFb1%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=worker3.simax49258.workers.dev&fp=firefox&type=ws&allowInsecure=0&sni=worker3.simax49258.workers.dev#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40planB_net%20%7C%202
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpma1h0dkNFUTFaVTFyekYzZklLMGZ3PT0@77.240.38.27:8443#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40configV2rayForFree%20%7C%2015
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20%40fast78_channel%20%7C%208
