@@ -1,1 +1,2 @@
 vless://eaa34d9f-662d-4378-8210-3508b5eee727@217.216.218.108:443?mode=auto&security=reality&encryption=none&pbk=B4gdMxfjdXtFuqg-Ek9CDKiJT6QQiKb-tV2VODt_ik0&type=xhttp&sni=savesafe.top&sid=def9b800fb6a3ddb#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%7C%20%40FreeConfigForYou%20%7C%208
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@188.164.156.216:8447?security=reality&encryption=none&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cooolbox.bg&sid=44087498a48b1bce#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%7C%20%40SOSkeyNET%20%7C%2032
