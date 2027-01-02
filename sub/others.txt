@@ -1,5 +1,5 @@
 socks://dWZDb2JoeWR6NFdkOkpkRmxyWmhxSFA%3D@69.16.157.244:1080#%40V2rayng_Fast%20%7C%2049
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%40FreakConfig%20%7C%2045
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%40FreakConfig%20%7C%2042
 http://8.8.8.8:53/#%40UnlimitedDev%20%7C%2026
 http://netlify.parsashonam.sbs:444#%40Parsashonam%20%7C%2042
 http://vercel.parsashonam.sbs:2096#%40Parsashonam%20%7C%2046
