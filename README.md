@@ -6,9 +6,9 @@
 
 <sub>بدون نیاز به لاگین یا API • به‌روزرسانی خودکار با GitHub Actions</sub>
 
-![configs](https://img.shields.io/badge/کانفیگ‌ها-1379-2ea44f?style=for-the-badge) ![channels](https://img.shields.io/badge/کانال‌ها-32-1f6feb?style=for-the-badge&logo=telegram&logoColor=white) ![protocols](https://img.shields.io/badge/پروتکل‌ها-7-8957e6?style=for-the-badge) ![countries](https://img.shields.io/badge/کشورها-0-orange?style=for-the-badge)
+![configs](https://img.shields.io/badge/کانفیگ‌ها-1370-2ea44f?style=for-the-badge) ![channels](https://img.shields.io/badge/کانال‌ها-32-1f6feb?style=for-the-badge&logo=telegram&logoColor=white) ![protocols](https://img.shields.io/badge/پروتکل‌ها-6-8957e6?style=for-the-badge) ![countries](https://img.shields.io/badge/کشورها-0-orange?style=for-the-badge)
 
-`⏱️ آخرین به‌روزرسانی: 2027-01-02 01:32 UTC`
+`⏱️ آخرین به‌روزرسانی: 2027-01-02 06:35 UTC`
 
 </div>
 
@@ -34,15 +34,14 @@ https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all_b64.txt
 
 | دسته | تعداد | لینک اشتراک (Base64) | متن خام |
 |:-----|:----:|:---------------------|:------:|
-| 🌐 **همه** | `1379` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all.txt) |
-| 🟢 **VMess** | `71` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vmess_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vmess.txt) |
-| ⚡ **VLESS** | `974` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vless_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vless.txt) |
-| 🛡️ **Reality** | `295` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/reality_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/reality.txt) |
-| 🐴 **Trojan** | `40` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/trojan_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/trojan.txt) |
-| 🔒 **Shadowsocks** | `255` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/shadowsocks_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/shadowsocks.txt) |
-| 🚀 **Hysteria** | `16` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/hysteria_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/hysteria.txt) |
-| 🪱 **WireGuard** | `1` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/wireguard_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/wireguard.txt) |
-| 📦 **سایر** | `22` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/others_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/others.txt) |
+| 🌐 **همه** | `1370` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all.txt) |
+| 🟢 **VMess** | `90` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vmess_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vmess.txt) |
+| ⚡ **VLESS** | `968` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vless_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/vless.txt) |
+| 🛡️ **Reality** | `291` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/reality_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/reality.txt) |
+| 🐴 **Trojan** | `44` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/trojan_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/trojan.txt) |
+| 🔒 **Shadowsocks** | `227` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/shadowsocks_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/shadowsocks.txt) |
+| 🚀 **Hysteria** | `5` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/hysteria_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/hysteria.txt) |
+| 📦 **سایر** | `36` | `https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/others_b64.txt` | [⬇️ خام](https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/others.txt) |
 
 > 💡 محتوای ستون **«لینک اشتراک (Base64)»** را کپی و در بخش *Subscription / اشتراک* کلاینت خود وارد کنید.
 
@@ -51,13 +50,12 @@ https://raw.githubusercontent.com/Arian-Alijani/Somthing/master/sub/all_b64.txt
 ```mermaid
 pie showData
     title توزیع کانفیگ‌ها بر اساس پروتکل
-    "VLESS" : 974
-    "Shadowsocks" : 255
-    "VMess" : 71
-    "Trojan" : 40
-    "سایر" : 22
-    "Hysteria" : 16
-    "WireGuard" : 1
+    "VLESS" : 968
+    "Shadowsocks" : 227
+    "VMess" : 90
+    "Trojan" : 44
+    "سایر" : 36
+    "Hysteria" : 5
 ```
 
 ## 📥 منابع (کانال‌های تلگرام)
@@ -70,34 +68,34 @@ pie showData
 | 1 | [@FreeConfigForYou](https://t.me/FreeConfigForYou) | `50` |
 | 2 | [@JKVPN](https://t.me/JKVPN) | `50` |
 | 3 | [@Parsashonam](https://t.me/Parsashonam) | `50` |
-| 4 | [@V2All](https://t.me/V2All) | `50` |
-| 5 | [@V2RAY_VMESS_free](https://t.me/V2RAY_VMESS_free) | `50` |
-| 6 | [@ZibaNabz](https://t.me/ZibaNabz) | `50` |
-| 7 | [@configV2rayForFree](https://t.me/configV2rayForFree) | `50` |
-| 8 | [@narcod_ping](https://t.me/narcod_ping) | `50` |
-| 9 | [@planB_net](https://t.me/planB_net) | `50` |
-| 10 | [@proxy48](https://t.me/proxy48) | `50` |
-| 11 | [@v2ray03](https://t.me/v2ray03) | `50` |
-| 12 | [@v2riran](https://t.me/v2riran) | `50` |
+| 4 | [@V2RAY_VMESS_free](https://t.me/V2RAY_VMESS_free) | `50` |
+| 5 | [@ZibaNabz](https://t.me/ZibaNabz) | `50` |
+| 6 | [@configV2rayForFree](https://t.me/configV2rayForFree) | `50` |
+| 7 | [@narcod_ping](https://t.me/narcod_ping) | `50` |
+| 8 | [@planB_net](https://t.me/planB_net) | `50` |
+| 9 | [@proxy48](https://t.me/proxy48) | `50` |
+| 10 | [@v2ray03](https://t.me/v2ray03) | `50` |
+| 11 | [@v2riran](https://t.me/v2riran) | `50` |
+| 12 | [@Farah_VPN](https://t.me/Farah_VPN) | `49` |
 | 13 | [@IRAN_access](https://t.me/IRAN_access) | `49` |
-| 14 | [@SimChin_ir](https://t.me/SimChin_ir) | `49` |
-| 15 | [@V2rayng_Fast](https://t.me/V2rayng_Fast) | `49` |
-| 16 | [@bored_vpn](https://t.me/bored_vpn) | `49` |
-| 17 | [@daily_configs](https://t.me/daily_configs) | `49` |
-| 18 | [@v2rayTG](https://t.me/v2rayTG) | `49` |
+| 14 | [@V2rayng_Fast](https://t.me/V2rayng_Fast) | `49` |
+| 15 | [@bored_vpn](https://t.me/bored_vpn) | `49` |
+| 16 | [@daily_configs](https://t.me/daily_configs) | `49` |
+| 17 | [@v2rayTG](https://t.me/v2rayTG) | `49` |
+| 18 | [@SimChin_ir](https://t.me/SimChin_ir) | `48` |
 | 19 | [@UnlimitedDev](https://t.me/UnlimitedDev) | `48` |
 | 20 | [@fast78_channel](https://t.me/fast78_channel) | `48` |
-| 21 | [@Farah_VPN](https://t.me/Farah_VPN) | `47` |
+| 21 | [@payam_nsi](https://t.me/payam_nsi) | `48` |
 | 22 | [@NTGreenplus](https://t.me/NTGreenplus) | `47` |
-| 23 | [@one_shop_official](https://t.me/one_shop_official) | `47` |
-| 24 | [@payam_nsi](https://t.me/payam_nsi) | `47` |
-| 25 | [@FreakConfig](https://t.me/FreakConfig) | `41` |
-| 26 | [@SOSkeyNET](https://t.me/SOSkeyNET) | `36` |
-| 27 | [@prroxyng](https://t.me/prroxyng) | `34` |
-| 28 | [@V2RAYROZ](https://t.me/V2RAYROZ) | `28` |
+| 23 | [@V2All](https://t.me/V2All) | `47` |
+| 24 | [@one_shop_official](https://t.me/one_shop_official) | `47` |
+| 25 | [@FreakConfig](https://t.me/FreakConfig) | `45` |
+| 26 | [@prroxyng](https://t.me/prroxyng) | `34` |
+| 27 | [@V2RAYROZ](https://t.me/V2RAYROZ) | `28` |
+| 28 | [@SOSkeyNET](https://t.me/SOSkeyNET) | `27` |
 | 29 | [@Ln2Ray](https://t.me/Ln2Ray) | `21` |
 | 30 | [@V2raysCollector](https://t.me/V2raysCollector) | `20` |
-| 31 | [@v2ray_dalghak](https://t.me/v2ray_dalghak) | `20` |
+| 31 | [@v2ray_dalghak](https://t.me/v2ray_dalghak) | `17` |
 | 32 | [@vpnplusee_free](https://t.me/vpnplusee_free) | `1` |
 
 </details>
